@@ -1,8 +1,8 @@
 # ![](https://api.iconify.design/mdi:hand-wave-outline.svg?color=%23F5A623) Hi, I'm Yanosh
 
-## Backend Developer · Go
+## Backend Developer · Go & TypeScript
 
-I build backend services, REST APIs and practical software products. My primary focus is Go, with full-stack experience in TypeScript and Vue.js.
+I build backend services, REST APIs and practical software products with Go and Node.js / TypeScript, with full-stack experience in Vue.js and React.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@ynshvrh-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/ynshvrh)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ynshvrh@gmail.com)
@@ -26,6 +26,9 @@ I build backend services, REST APIs and practical software products. My primary 
 
 ![Chi](https://img.shields.io/badge/Chi-000000?style=flat)
 ![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat&logo=gin&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat&logo=hono&logoColor=white)
 
 **Frontend**
 
@@ -35,7 +38,6 @@ I build backend services, REST APIs and practical software products. My primary 
 **Databases**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
 **Tools**
 
@@ -46,17 +48,22 @@ I build backend services, REST APIs and practical software products. My primary 
 
 ## ![](https://api.iconify.design/mdi:rocket-launch-outline.svg?color=%236e7681) Projects
 
-### [E-Fridge](https://github.com/ynshvrh/E-Fridge) · [API](https://github.com/ynshvrh/E-Fridge-Api)
+### [E-Fridge](https://github.com/ynshvrh/E-Fridge) · [API](https://github.com/ynshvrh/E-Fridge-Api) · [Live app](https://e-fridge.pages.dev)
 
 A food inventory management application for tracking expiration dates, discovering recipes, managing shopping lists and planning meals.
 
-`Go` `PostgreSQL` `Vue.js` `JWT` `Google OAuth` `Docker`
+`Go` `Chi` `PostgreSQL` `Vue.js` `JWT` `Google OAuth` `Docker`
 
 ### [AkademVault](https://github.com/ynshvrh/AkademVault-Web) · [API](https://github.com/ynshvrh/AkademVault-API)
 
 A student group platform developed as a diploma project, featuring messaging, file storage, planning and scheduling.
 
 `C#` `ASP.NET Core` `Angular` `PostgreSQL` `SignalR` `GraphQL`
+
+### Systems & Embedded
+
+- [DiskAch](https://github.com/ynshvrh/DiskAch): disk usage analyzer for Linux, written in C++20.
+- [stm32-button-led](https://github.com/ynshvrh/stm32-button-led): STM32 button + LED with interrupts, debouncing and a state machine, runs in Wokwi.
 
 ---
 
