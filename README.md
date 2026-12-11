@@ -20,7 +20,7 @@ I build backend services, REST APIs and practical software products with Go and 
 **Learning**
 
 ![C++](https://img.shields.io/badge/C++-in_progress-555555?style=flat&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-bonus-8a8a8a?style=flat&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-bonus-8a8a8a?style=flat&logo=kotlin&logoColor=white)
 
 **Backend**
 
