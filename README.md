@@ -20,13 +20,12 @@ I build backend services, REST APIs and practical software products with Go and 
 **Learning**
 
 ![C++](https://img.shields.io/badge/C++-in_progress-555555?style=flat&logo=cplusplus&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-bonus-8a8a8a?style=flat&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-bonus-8a8a8a?style=flat&logo=rust&logoColor=white)
 
 **Backend**
 
 ![Chi](https://img.shields.io/badge/Chi-000000?style=flat)
 ![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat&logo=gin&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
 ![Hono](https://img.shields.io/badge/Hono-E36002?style=flat&logo=hono&logoColor=white)
 
