@@ -16,6 +16,7 @@ I build backend services, REST APIs and practical software products, with fronte
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 Commercial experience with Go · Diploma project in C#
@@ -35,3 +36,8 @@ Commercial experience with Go · Diploma project in C#
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
+---
+
+## ![](https://api.iconify.design/mdi:map-marker-outline.svg?color=%236e7681) Location
+
+Kyiv, Ukraine · Open to remote opportunities
